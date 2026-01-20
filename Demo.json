@@ -1,0 +1,115 @@
+
+{
+  "destination": "Dharmapuri",
+  "best_time_to_visit": "October to March",
+  "tourist_places": [
+    {
+      "name": "Hogenakkal Falls",
+      "type": "Waterfalls",
+      "recommended_time": "Morning",
+      "location": {
+        "area": "Hogenakkal",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "country": "India"
+      },
+      "estimated_cost": {
+        "entry_fee": 0,
+        "coracle_ride": 300,
+        "local_food": 200,
+        "local_transport": 200,
+        "total_estimated_cost": 700
+      },
+      "guidance": "Visit Hogenakkal Falls in the morning to avoid crowds. A coracle ride, local fish food, and nearby travel together may cost approximately ₹600–₹800 per person."
+    },
+    {
+      "name": "Theerthamalai Temple",
+      "type": "Temple",
+      "recommended_time": "Early Morning",
+      "location": {
+        "area": "Theerthamalai",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "country": "India"
+      },
+      "estimated_cost": {
+        "entry_fee": 0,
+        "pooja_items": 150,
+        "local_transport": 250,
+        "food": 150,
+        "total_estimated_cost": 550
+      },
+      "guidance": "Early morning is ideal for a peaceful darshan at Theerthamalai Temple. Including pooja items, food, and transport, the visit may cost around ₹500–₹600."
+    },
+    {
+      "name": "Crocodile Rehabilitation Centre",
+      "type": "Wildlife",
+      "recommended_time": "Afternoon",
+      "location": {
+        "area": "Hogenakkal",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "country": "India"
+      },
+      "estimated_cost": {
+        "entry_fee": 50,
+        "local_transport": 200,
+        "snacks": 100,
+        "total_estimated_cost": 350
+      },
+      "guidance": "The Crocodile Rehabilitation Centre is best visited in the afternoon. Entry fee and nearby travel together usually cost around ₹300–₹400."
+    },
+    {
+      "name": "Subramanya Siva Memorial",
+      "type": "Historical",
+      "recommended_time": "Afternoon",
+      "location": {
+        "area": "Papireddipatti",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "country": "India"
+      },
+      "estimated_cost": {
+        "entry_fee": 0,
+        "local_transport": 200,
+        "snacks": 100,
+        "total_estimated_cost": 300
+      },
+      "guidance": "This memorial is a calm historical site suitable for a short visit. Travel and light refreshments together may cost around ₹300."
+    },
+    {
+      "name": "Chenraya Perumal Temple",
+      "type": "Temple",
+      "recommended_time": "Morning",
+      "location": {
+        "area": "Adhiyamankottai",
+        "district": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "country": "India"
+      },
+      "estimated_cost": {
+        "entry_fee": 0,
+        "pooja_items": 150,
+        "local_transport": 200,
+        "total_estimated_cost": 350
+      },
+      "guidance": "Morning visits are recommended for a peaceful experience at Chenraya Perumal Temple. Pooja items and local travel together may cost around ₹300–₹400."
+    }
+  ],
+  "travel_time_estimate": {
+    "from_chennai": "6–7 hours by road",
+    "from_bangalore": "4–5 hours by road"
+  },
+  "estimated_cost": {
+    "one_day_trip": 2500,
+    "two_day_trip": 4500
+  },
+  "guidance_tips": [
+    "Start early to cover all places in a single day",
+    "Visit Hogenakkal Falls before noon for safety and comfort",
+    "Carry drinking water and sufficient cash",
+    "Wear comfortable footwear for walking",
+    "Avoid peak monsoon season due to strong river flow"
+  ]
+}
+
