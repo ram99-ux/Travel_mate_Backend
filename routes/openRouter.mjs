@@ -113,7 +113,7 @@ END DATE: ${end_date}
 `;
 
     const response = await openrouter.chat.send({
-      model: "nvidia/nemotron-3-nano-30b-a3b:free",
+      model: "nvidia/nemotron-3.5-super-vl:free",
       messages: [{ role: "user", content: prompt }],
       stream: false,
       
